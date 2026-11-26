@@ -1,0 +1,306 @@
+teamID,year,city,name,fullName,abbrev,wins,losses,ties,standing,division.divisionID,division.name,winPct,isTop2Division
+phoenix,2025,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,6,6,0,4,east,East,0.5,0
+allstars1,2000,Rowan's,All-Stars,Rowan's All-Stars,Rowan,0,0,0,1,east,East,,1
+union,2013,Chicago,Union,Chicago Union,CHI,14,3,0,2,midwest,Midwest,0.8235294117647058,1
+allstars2,2000,KPS',All-Stars,KPS' All-Stars,KPS,0,0,0,2,midwest,Midwest,,1
+empire,2022,New York,Empire,New York Empire,NY,15,0,0,1,east,East,1.0,1
+breeze,2022,DC,Breeze,DC Breeze,DC,11,3,0,2,east,East,0.7857142857142857,1
+aviators,2023,LA,Aviators,LA Aviators,LA,8,6,0,3,west,West,0.5714285714285714,0
+allstars1,2022,East-Central,All-Stars,East-Central All-Stars,EC,0,0,0,1,allstars,All Stars,,1
+flyers,2022,Carolina,Flyers,Carolina Flyers,CAR,12,2,0,1,south,South,0.8571428571428571,1
+sol,2022,Austin,Sol,Austin Sol,ATX,9,4,0,2,south,South,0.6923076923076923,1
+royal,2021,Montreal,Royal,Montreal Royal,MTL,7,2,0,2,canada,Canada,0.7777777777777778,1
+outlaws,2021,Ottawa,Outlaws,Ottawa Outlaws,OTT,3,5,0,3,canada,Canada,0.375,0
+rush,2021,Toronto,Rush,Toronto Rush,TOR,3,6,0,1,canada,Canada,0.3333333333333333,1
+flyers,2019,Raleigh,Flyers,Raleigh Flyers,RAL,10,3,0,2,south,South,0.7692307692307693,1
+legion,2019,Dallas,Legion,Dallas Legion,DAL,10,5,0,1,south,South,0.6666666666666666,1
+hustle,2019,Atlanta,Hustle,Atlanta Hustle,ATL,5,7,0,3,south,South,0.4166666666666667,0
+cannons,2019,Tampa Bay,Cannons,Tampa Bay Cannons,TB,4,8,0,4,south,South,0.3333333333333333,0
+sol,2019,Austin,Sol,Austin Sol,AUS,3,9,0,5,south,South,0.25,0
+growlers,2019,San Diego,Growlers,San Diego Growlers,SD,11,3,0,1,west,West,0.7857142857142857,1
+aviators,2019,LA,Aviators,LA Aviators,LA,9,4,0,2,west,West,0.6923076923076923,1
+spiders,2019,San Jose,Spiders,San Jose Spiders,SJ,3,9,0,3,west,West,0.25,0
+cascades,2019,Seattle,Cascades,Seattle Cascades,SEA,2,10,0,4,west,West,0.16666666666666666,0
+empire,2019,New York,Empire,New York Empire,NY,15,0,0,1,east,East,1.0,1
+rush,2019,Toronto,Rush,Toronto Rush,TOR,8,6,0,2,east,East,0.5714285714285714,1
+breeze,2019,DC,Breeze,DC Breeze,DC,7,6,0,3,east,East,0.5384615384615384,0
+royal,2019,Montreal,Royal,Montreal Royal,MTL,4,8,0,4,east,East,0.3333333333333333,0
+phoenix,2019,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,4,8,0,5,east,East,0.3333333333333333,0
+outlaws,2019,Ottawa,Outlaws,Ottawa Outlaws,OTT,3,9,0,6,east,East,0.25,0
+alleycats,2019,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,9,5,0,1,midwest,Midwest,0.6428571428571429,1
+thunderbirds,2019,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,9,5,0,2,midwest,Midwest,0.6428571428571429,1
+union,2019,Chicago,Union,Chicago Union,CHI,7,6,0,3,midwest,Midwest,0.5384615384615384,0
+radicals,2019,Madison,Radicals,Madison Radicals,MAD,6,6,0,5,midwest,Midwest,0.5,0
+windchill,2019,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,6,6,0,4,midwest,Midwest,0.5,0
+mechanix,2019,Detroit,Mechanix,Detroit Mechanix,DET,0,12,0,6,midwest,Midwest,0.0,0
+spinners,2012,Philadelphia,Spinners,Philadelphia Spinners,PHS,15,2,0,1,east,East,0.8823529411764706,1
+constitution,2012,Connecticut,Constitution,Connecticut Constitution,CON,8,4,0,3,east,East,0.6666666666666666,0
+rampage,2012,Rhode Island,Rampage,Rhode Island Rampage,RIR,6,9,0,2,east,East,0.4,1
+dragons,2012,Rochester,Dragons,Rochester Dragons,ROC,3,12,0,4,east,East,0.2,0
+revolution,2012,Cincinnati,Revolution,Cincinnati Revolution,CIN,8,8,0,2,midwest,Midwest,0.5,1
+alleycats,2012,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,8,8,0,1,midwest,Midwest,0.5,1
+cranes,2012,Columbus,Cranes,Columbus Cranes,CLB,7,9,0,3,midwest,Midwest,0.4375,0
+mechanix,2012,Detroit,Mechanix,Detroit Mechanix,DET,6,9,0,4,midwest,Midwest,0.4,0
+rush,2013,Toronto,Rush,Toronto Rush,TOR,18,0,0,1,east,East,1.0,1
+empire,2013,New York,Empire,New York Empire,NY,12,6,0,2,east,East,0.6666666666666666,1
+phoenix,2013,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,9,8,0,3,east,East,0.5294117647058824,0
+dragons,2013,Rochester,Dragons,Rochester Dragons,ROC,6,10,0,4,east,East,0.375,0
+breeze,2013,DC,Breeze,DC Breeze,DC,4,12,0,5,east,East,0.25,0
+hammerheads,2013,New Jersey,Hammerheads,New Jersey Hammerheads,NJH,2,14,0,6,east,East,0.125,0
+radicals,2013,Madison,Radicals,Madison Radicals,MAD,15,4,0,1,midwest,Midwest,0.7894736842105263,1
+alleycats,2013,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,9,8,0,3,midwest,Midwest,0.5294117647058824,0
+mechanix,2013,Detroit,Mechanix,Detroit Mechanix,DET,4,12,0,6,midwest,Midwest,0.25,0
+windchill,2013,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,4,12,0,4,midwest,Midwest,0.25,0
+revolution,2013,Cincinnati,Revolution,Cincinnati Revolution,CIN,4,12,0,5,midwest,Midwest,0.25,0
+radicals,2014,Madison,Radicals,Madison Radicals,MAD,13,3,0,1,midwest,Midwest,0.8125,1
+alleycats,2014,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,9,6,0,3,midwest,Midwest,0.6,0
+union,2014,Chicago,Union,Chicago Union,CHI,9,6,0,2,midwest,Midwest,0.6,1
+windchill,2014,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,8,6,0,4,midwest,Midwest,0.5714285714285714,0
+hustle,2022,Atlanta,Hustle,Atlanta Hustle,ATL,8,4,0,3,south,South,0.6666666666666666,0
+mechanix,2022,Detroit,Mechanix,Detroit Mechanix,DET,0,12,0,6,central,Central,0.0,0
+legion,2022,Dallas,Legion,Dallas Legion,DAL,1,11,0,4,south,South,0.08333333333333333,0
+cannons,2022,Tampa Bay,Cannons,Tampa Bay Cannons,TB,1,11,0,5,south,South,0.08333333333333333,0
+allstars1,2026,WUL,All-Stars,WUL All-Stars,WUL,0,0,0,2,allstars,All Stars,,1
+aviators,2024,LA,Aviators,LA Aviators,LA,3,9,0,6,west,West,0.25,0
+union,2025,Chicago,Union,Chicago Union,CHI,12,1,0,1,central,Central,0.9230769230769231,1
+radicals,2023,Madison,Radicals,Madison Radicals,MAD,4,8,0,5,central,Central,0.3333333333333333,0
+steel,2024,Oregon,Steel,Oregon Steel,POR,1,11,0,7,west,West,0.08333333333333333,0
+allstars2,2025,PUL,All-Stars,PUL All-Stars,PUL,0,0,0,1,allstars,All Stars,,1
+revolution,2014,Cincinnati,Revolution,Cincinnati Revolution,CIN,4,10,0,5,midwest,Midwest,0.2857142857142857,0
+mechanix,2014,Detroit,Mechanix,Detroit Mechanix,DET,0,14,0,6,midwest,Midwest,0.0,0
+rush,2016,Toronto,Rush,Toronto Rush,TOR,13,3,0,1,east,East,0.8125,1
+breeze,2016,DC,Breeze,DC Breeze,DC,11,5,0,2,east,East,0.6875,1
+empire,2016,New York,Empire,New York Empire,NY,7,8,0,3,east,East,0.4666666666666667,0
+outlaws,2016,Ottawa,Outlaws,Ottawa Outlaws,OTT,7,7,0,4,east,East,0.5,0
+royal,2016,Montreal,Royal,Montreal Royal,MTL,6,8,0,5,east,East,0.42857142857142855,0
+phoenix,2016,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,0,14,0,6,east,East,0.0,0
+rush,2015,Toronto,Rush,Toronto Rush,TOR,14,2,0,1,east,East,0.875,1
+empire,2015,New York,Empire,New York Empire,NY,12,4,0,2,east,East,0.75,1
+royal,2015,Montreal,Royal,Montreal Royal,MTL,9,6,0,3,east,East,0.6,0
+breeze,2015,DC,Breeze,DC Breeze,DC,7,7,0,5,east,East,0.5,0
+outlaws,2015,Ottawa,Outlaws,Ottawa Outlaws,OTT,7,7,0,4,east,East,0.5,0
+dragons,2015,Rochester,Dragons,Rochester Dragons,ROC,1,13,0,7,east,East,0.07142857142857142,0
+phoenix,2015,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,1,13,0,6,east,East,0.07142857142857142,0
+rush,2017,Toronto,Rush,Toronto Rush,TOR,13,4,0,1,east,East,0.7647058823529411,1
+breeze,2017,DC,Breeze,DC Breeze,DC,11,5,0,2,east,East,0.6875,1
+royal,2017,Montreal,Royal,Montreal Royal,MTL,9,6,0,3,east,East,0.6,0
+empire,2017,New York,Empire,New York Empire,NY,6,8,0,4,east,East,0.42857142857142855,0
+phoenix,2017,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,4,10,0,5,east,East,0.2857142857142857,0
+outlaws,2017,Ottawa,Outlaws,Ottawa Outlaws,OTT,2,12,0,6,east,East,0.14285714285714285,0
+spiders,2015,San Jose,Spiders,San Jose Spiders,SJ,13,4,0,1,west,West,0.7647058823529411,1
+cascades,2015,Seattle,Cascades,Seattle Cascades,SEA,9,7,0,2,west,West,0.5625,1
+flamethrowers,2015,San Francisco,FlameThrowers,San Francisco FlameThrowers,SF,8,7,0,3,west,West,0.5333333333333333,0
+growlers,2015,San Diego,Growlers,San Diego Growlers,SD,7,7,0,4,west,West,0.5,0
+aviators,2015,LA,Aviators,LA Aviators,LA,5,9,0,5,west,West,0.35714285714285715,0
+riptide,2015,Vancouver,Riptide,Vancouver Riptide,VAN,4,10,0,6,west,West,0.2857142857142857,0
+flamethrowers,2017,San Francisco,FlameThrowers,San Francisco FlameThrowers,SF,13,4,0,1,west,West,0.7647058823529411,1
+aviators,2017,LA,Aviators,LA Aviators,LA,10,6,0,2,west,West,0.625,1
+spiders,2017,San Jose,Spiders,San Jose Spiders,SJ,8,7,0,3,west,West,0.5333333333333333,0
+cascades,2017,Seattle,Cascades,Seattle Cascades,SEA,7,7,0,5,west,West,0.5,0
+growlers,2017,San Diego,Growlers,San Diego Growlers,SD,7,7,0,4,west,West,0.5,0
+riptide,2017,Vancouver,Riptide,Vancouver Riptide,VAN,1,13,0,6,west,West,0.07142857142857142,0
+flamethrowers,2016,San Francisco,FlameThrowers,San Francisco FlameThrowers,SF,11,4,0,2,west,West,0.7333333333333333,1
+aviators,2016,LA,Aviators,LA Aviators,LA,9,6,0,3,west,West,0.6,0
+cascades,2016,Seattle,Cascades,Seattle Cascades,SEA,12,6,0,1,west,West,0.6666666666666666,1
+riptide,2016,Vancouver,Riptide,Vancouver Riptide,VAN,6,8,0,4,west,West,0.42857142857142855,0
+spiders,2016,San Jose,Spiders,San Jose Spiders,SJ,5,9,0,5,west,West,0.35714285714285715,0
+growlers,2016,San Diego,Growlers,San Diego Growlers,SD,2,12,0,6,west,West,0.14285714285714285,0
+legion,2016,Dallas,Legion,Dallas Legion,DAL,17,0,0,1,south,South,1.0,1
+flyers,2016,Raleigh,Flyers,Raleigh Flyers,RAL,9,6,0,3,south,South,0.6,0
+hustle,2016,Atlanta,Hustle,Atlanta Hustle,ATL,8,8,0,2,south,South,0.5,1
+sol,2016,Austin,Sol,Austin Sol,AUS,7,7,0,4,south,South,0.5,0
+cannons,2016,Jacksonville,Cannons,Jacksonville Cannons,JAX,5,9,0,5,south,South,0.35714285714285715,0
+express,2016,Charlotte,Express,Charlotte Express,CHA,4,10,0,6,south,South,0.2857142857142857,0
+nightwatch,2016,Nashville,Nightwatch,Nashville Nightwatch,NSH,3,11,0,7,south,South,0.21428571428571427,0
+radicals,2017,Madison,Radicals,Madison Radicals,MAD,13,3,0,1,midwest,Midwest,0.8125,1
+windchill,2017,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,11,4,0,3,midwest,Midwest,0.7333333333333333,0
+thunderbirds,2017,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,10,6,0,2,midwest,Midwest,0.625,1
+alleycats,2017,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,5,9,0,4,midwest,Midwest,0.35714285714285715,0
+union,2017,Chicago,Union,Chicago Union,CHI,3,11,0,5,midwest,Midwest,0.21428571428571427,0
+mechanix,2017,Detroit,Mechanix,Detroit Mechanix,DET,1,13,0,6,midwest,Midwest,0.07142857142857142,0
+radicals,2016,Madison,Radicals,Madison Radicals,MAD,15,1,0,1,midwest,Midwest,0.9375,1
+thunderbirds,2016,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,11,5,0,2,midwest,Midwest,0.6875,1
+windchill,2016,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,9,6,0,3,midwest,Midwest,0.6,0
+alleycats,2016,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,8,6,0,4,midwest,Midwest,0.5714285714285714,0
+mechanix,2016,Detroit,Mechanix,Detroit Mechanix,DET,4,10,0,6,midwest,Midwest,0.2857142857142857,0
+union,2016,Chicago,Union,Chicago Union,CHI,4,10,0,5,midwest,Midwest,0.2857142857142857,0
+revolution,2016,Cincinnati,Revolution,Cincinnati Revolution,CIN,0,14,0,7,midwest,Midwest,0.0,0
+flyers,2015,Raleigh,Flyers,Raleigh Flyers,RAL,12,4,0,1,south,South,0.75,1
+cannons,2015,Jacksonville,Cannons,Jacksonville Cannons,JAX,10,5,0,2,south,South,0.6666666666666666,1
+hustle,2015,Atlanta,Hustle,Atlanta Hustle,ATL,10,4,0,3,south,South,0.7142857142857143,0
+express,2015,Charlotte,Express,Charlotte Express,CHA,2,12,0,5,south,South,0.14285714285714285,0
+nightwatch,2015,Nashville,Nightwatch,Nashville Nightwatch,NSH,2,12,0,4,south,South,0.14285714285714285,0
+flyers,2017,Raleigh,Flyers,Raleigh Flyers,RAL,13,2,0,2,south,South,0.8666666666666667,1
+legion,2017,Dallas,Legion,Dallas Legion,DAL,13,4,0,1,south,South,0.7647058823529411,1
+cannons,2017,Jacksonville,Cannons,Jacksonville Cannons,JAX,10,5,0,3,south,South,0.6666666666666666,0
+hustle,2017,Atlanta,Hustle,Atlanta Hustle,ATL,5,9,0,4,south,South,0.35714285714285715,0
+sol,2017,Austin,Sol,Austin Sol,AUS,4,10,0,5,south,South,0.2857142857142857,0
+nightwatch,2017,Nashville,Nightwatch,Nashville Nightwatch,NSH,0,14,0,6,south,South,0.0,0
+growlers,2021,San Diego,Growlers,San Diego Growlers,SD,11,3,0,1,west,West,0.7857142857142857,1
+legion,2021,Dallas,Legion,Dallas Legion,DAL,8,5,0,2,west,West,0.6153846153846154,1
+sol,2021,Austin,Sol,Austin Sol,AUS,6,6,0,3,west,West,0.5,0
+aviators,2021,LA,Aviators,LA Aviators,LA,5,7,0,4,west,West,0.4166666666666667,0
+spiders,2021,San Jose,Spiders,San Jose Spiders,SJ,4,8,0,5,west,West,0.3333333333333333,0
+cascades,2021,Seattle,Cascades,Seattle Cascades,SEA,3,9,0,6,west,West,0.25,0
+radicals,2015,Madison,Radicals,Madison Radicals,MAD,15,2,0,1,midwest,Midwest,0.8823529411764706,1
+thunderbirds,2015,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,13,3,0,2,midwest,Midwest,0.8125,1
+union,2015,Chicago,Union,Chicago Union,CHI,8,6,1,3,midwest,Midwest,0.5666666666666667,0
+alleycats,2015,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,7,7,0,4,midwest,Midwest,0.5,0
+windchill,2015,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,6,7,1,5,midwest,Midwest,0.4642857142857143,0
+revolution,2015,Cincinnati,Revolution,Cincinnati Revolution,CIN,2,12,0,6,midwest,Midwest,0.14285714285714285,0
+mechanix,2015,Detroit,Mechanix,Detroit Mechanix,DET,0,14,0,7,midwest,Midwest,0.0,0
+breeze,2021,DC,Breeze,DC Breeze,DC,10,3,0,3,atlantic,Atlantic,0.7692307692307693,0
+empire,2021,New York,Empire,New York Empire,NY,12,3,0,2,atlantic,Atlantic,0.8,1
+hustle,2021,Atlanta,Hustle,Atlanta Hustle,ATL,9,4,0,4,atlantic,Atlantic,0.6923076923076923,0
+flyers,2021,Raleigh,Flyers,Raleigh Flyers,RAL,11,4,0,1,atlantic,Atlantic,0.7333333333333333,1
+glory,2021,Boston,Glory,Boston Glory,BOS,5,7,0,5,atlantic,Atlantic,0.4166666666666667,0
+phoenix,2021,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,3,9,0,6,atlantic,Atlantic,0.25,0
+cannons,2021,Tampa Bay,Cannons,Tampa Bay Cannons,TB,2,10,0,7,atlantic,Atlantic,0.16666666666666666,0
+thunderbirds,2021,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,1,11,0,8,atlantic,Atlantic,0.08333333333333333,0
+union,2021,Chicago,Union,Chicago Union,CHI,11,3,0,1,central,Central,0.7857142857142857,1
+windchill,2021,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,10,3,0,2,central,Central,0.7692307692307693,1
+radicals,2021,Madison,Radicals,Madison Radicals,MAD,7,5,0,3,central,Central,0.5833333333333334,0
+alleycats,2021,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,3,9,0,4,central,Central,0.25,0
+mechanix,2021,Detroit,Mechanix,Detroit Mechanix,DET,0,12,0,5,central,Central,0.0,0
+radicals,2018,Madison,Radicals,Madison Radicals,MAD,15,2,0,1,midwest,Midwest,0.8823529411764706,1
+alleycats,2018,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,12,4,0,2,midwest,Midwest,0.75,1
+windchill,2018,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,8,7,0,3,midwest,Midwest,0.5333333333333333,0
+union,2018,Chicago,Union,Chicago Union,CHI,5,9,0,4,midwest,Midwest,0.35714285714285715,0
+thunderbirds,2018,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,4,10,0,5,midwest,Midwest,0.2857142857142857,0
+mechanix,2018,Detroit,Mechanix,Detroit Mechanix,DET,0,14,0,6,midwest,Midwest,0.0,0
+legion,2018,Dallas,Legion,Dallas Legion,DAL,15,2,0,1,south,South,0.8823529411764706,1
+flyers,2018,Raleigh,Flyers,Raleigh Flyers,RAL,11,5,0,2,south,South,0.6875,1
+hustle,2018,Atlanta,Hustle,Atlanta Hustle,ATL,7,7,0,4,south,South,0.5,0
+sol,2018,Austin,Sol,Austin Sol,AUS,6,9,0,3,south,South,0.4,0
+cannons,2018,Tampa Bay,Cannons,Tampa Bay Cannons,TB,4,10,0,5,south,South,0.2857142857142857,0
+nightwatch,2018,Nashville,Nightwatch,Nashville Nightwatch,NSH,3,11,0,6,south,South,0.21428571428571427,0
+rush,2018,Toronto,Rush,Toronto Rush,TOR,13,2,0,2,east,East,0.8666666666666667,1
+breeze,2018,DC,Breeze,DC Breeze,DC,8,6,1,3,east,East,0.5666666666666667,0
+empire,2018,New York,Empire,New York Empire,NY,10,7,0,1,east,East,0.5882352941176471,1
+royal,2018,Montreal,Royal,Montreal Royal,MTL,6,8,0,4,east,East,0.42857142857142855,0
+phoenix,2018,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,5,8,1,5,east,East,0.39285714285714285,0
+outlaws,2018,Ottawa,Outlaws,Ottawa Outlaws,OTT,3,11,0,6,east,East,0.21428571428571427,0
+aviators,2018,LA,Aviators,LA Aviators,LA,12,4,0,1,west,West,0.75,1
+growlers,2018,San Diego,Growlers,San Diego Growlers,SD,7,8,0,2,west,West,0.4666666666666667,1
+spiders,2018,San Jose,Spiders,San Jose Spiders,SJ,6,8,0,3,west,West,0.42857142857142855,0
+flamethrowers,2018,San Francisco,FlameThrowers,San Francisco FlameThrowers,SF,5,9,0,5,west,West,0.35714285714285715,0
+cascades,2018,Seattle,Cascades,Seattle Cascades,SEA,5,9,0,4,west,West,0.35714285714285715,0
+rush,2014,Toronto,Rush,Toronto Rush,TOR,15,2,0,1,east,East,0.8823529411764706,1
+empire,2014,New York,Empire,New York Empire,NY,11,5,0,2,east,East,0.6875,1
+breeze,2014,DC,Breeze,DC Breeze,DC,10,5,0,3,east,East,0.6666666666666666,0
+royal,2014,Montreal,Royal,Montreal Royal,MTL,6,8,0,4,east,East,0.42857142857142855,0
+phoenix,2014,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,2,12,0,5,east,East,0.14285714285714285,0
+dragons,2014,Rochester,Dragons,Rochester Dragons,ROC,1,13,0,6,east,East,0.07142857142857142,0
+spiders,2014,San Jose,Spiders,San Jose Spiders,SJ,16,1,0,1,west,West,0.9411764705882353,1
+flamethrowers,2014,San Francisco,FlameThrowers,San Francisco FlameThrowers,SF,11,4,0,2,west,West,0.7333333333333333,1
+riptide,2014,Vancouver,Riptide,Vancouver Riptide,VAN,8,6,0,3,west,West,0.5714285714285714,0
+cascades,2014,Seattle,Cascades,Seattle Cascades,SEA,3,11,0,4,west,West,0.21428571428571427,0
+lions,2014,Salt Lake,Lions,Salt Lake Lions,SLC,0,14,0,5,west,West,0.0,0
+mechanix,2023,Detroit,Mechanix,Detroit Mechanix,DET,0,12,0,6,central,Central,0.0,0
+outlaws,2022,Ottawa,Outlaws,Ottawa Outlaws,OTT,2,10,0,7,east,East,0.16666666666666666,0
+cascades,2022,Seattle,Cascades,Seattle Cascades,SEA,2,10,0,6,west,West,0.16666666666666666,0
+royal,2022,Montreal,Royal,Montreal Royal,MTL,4,8,0,5,east,East,0.3333333333333333,0
+steel,2022,Portland,Steel,Portland Steel,POR,2,10,0,7,west,West,0.16666666666666666,0
+union,2022,Chicago,Union,Chicago Union,CHI,13,2,0,1,central,Central,0.8666666666666667,1
+windchill,2022,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,10,4,0,2,central,Central,0.7142857142857143,1
+allstars2,2026,PUL,All-Stars,PUL All-Stars,PUL,0,0,0,1,allstars,All Stars,,1
+alleycats,2022,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,6,7,0,3,central,Central,0.46153846153846156,0
+radicals,2022,Madison,Radicals,Madison Radicals,MAD,6,6,0,4,central,Central,0.5,0
+allstars2,2022,South-West,All-Stars,South-West All-Stars,SW,0,0,0,2,allstars,All Stars,,1
+growlers,2022,San Diego,Growlers,San Diego Growlers,SD,9,4,0,3,west,West,0.6923076923076923,0
+spiders,2022,Oakland,Spiders,Oakland Spiders,OAK,4,8,0,4,west,West,0.3333333333333333,0
+aviators,2022,LA,Aviators,LA Aviators,LA,4,8,0,5,west,West,0.3333333333333333,0
+thunderbirds,2022,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,4,8,0,5,central,Central,0.3333333333333333,0
+windchill,2023,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,11,3,0,1,central,Central,0.7857142857142857,1
+growlers,2023,San Diego,Growlers,San Diego Growlers,SD,3,9,0,6,west,West,0.25,0
+royal,2025,Montreal,Royal,Montreal Royal,MTL,4,8,0,5,east,East,0.3333333333333333,0
+windchill,2025,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,12,4,0,2,central,Central,0.75,1
+radicals,2025,Madison,Radicals,Madison Radicals,MAD,7,6,0,3,central,Central,0.5384615384615384,0
+shred,2024,Salt Lake,Shred,Salt Lake Shred,SLC,10,3,0,2,west,West,0.7692307692307693,1
+alleycats,2023,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,10,4,0,2,central,Central,0.7142857142857143,1
+thunderbirds,2025,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,3,9,0,5,central,Central,0.25,0
+mechanix,2025,Detroit,Mechanix,Detroit Mechanix,DET,1,11,0,6,central,Central,0.08333333333333333,0
+shred,2025,Salt Lake,Shred,Salt Lake Shred,SLC,12,2,0,1,west,West,0.8571428571428571,1
+union,2023,Chicago,Union,Chicago Union,CHI,6,7,0,3,central,Central,0.46153846153846156,0
+apex,2025,Colorado,Apex,Colorado Apex,COL,8,5,0,3,west,West,0.6153846153846154,0
+bighorns,2025,Vegas,Bighorns,Vegas Bighorns,LV,0,12,0,6,west,West,0.0,0
+windchill,2024,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,12,3,0,1,central,Central,0.8,1
+thunderbirds,2023,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,5,7,0,4,central,Central,0.4166666666666667,0
+spiders,2024,Oakland,Spiders,Oakland Spiders,OAK,8,5,0,3,west,West,0.6153846153846154,0
+hustle,2023,Atlanta,Hustle,Atlanta Hustle,ATL,10,3,0,1,south,South,0.7692307692307693,1
+sol,2023,Austin,Sol,Austin Sol,ATX,11,4,0,2,south,South,0.7333333333333333,1
+apex,2024,Colorado,Apex,Colorado Apex,COL,6,6,0,4,west,West,0.5,0
+phoenix,2022,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,6,7,0,3,east,East,0.46153846153846156,0
+glory,2022,Boston,Glory,Boston Glory,BOS,4,8,0,4,east,East,0.3333333333333333,0
+rush,2022,Toronto,Rush,Toronto Rush,TOR,4,8,0,6,east,East,0.3333333333333333,0
+apex,2022,Colorado,Apex,Colorado Apex,COL,12,2,0,1,west,West,0.8571428571428571,1
+shred,2023,Salt Lake,Shred,Salt Lake Shred,SLC,13,2,0,1,west,West,0.8666666666666667,1
+steel,2023,Oregon,Steel,Oregon Steel,POR,1,11,0,7,west,West,0.08333333333333333,0
+apex,2023,Colorado,Apex,Colorado Apex,COL,8,5,0,2,west,West,0.6153846153846154,1
+radicals,2024,Madison,Radicals,Madison Radicals,MAD,9,5,0,2,central,Central,0.6428571428571429,1
+breeze,2024,DC,Breeze,DC Breeze,DC,11,3,0,1,east,East,0.7857142857142857,1
+flyers,2023,Carolina,Flyers,Carolina Flyers,CAR,7,6,0,3,south,South,0.5384615384615384,0
+havoc,2024,Houston,Havoc,Houston Havoc,HTX,5,7,0,4,south,South,0.4166666666666667,0
+growlers,2024,San Diego,Growlers,San Diego Growlers,SD,4,8,0,5,west,West,0.3333333333333333,0
+union,2024,Chicago,Union,Chicago Union,CHI,7,6,0,3,central,Central,0.5384615384615384,0
+glory,2024,Boston,Glory,Boston Glory,BOS,10,4,0,2,east,East,0.7142857142857143,1
+alleycats,2024,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,6,6,0,4,central,Central,0.5,0
+spiders,2023,Oakland,Spiders,Oakland Spiders,OAK,7,5,0,4,west,West,0.5833333333333334,0
+empire,2023,New York,Empire,New York Empire,NY,15,0,0,1,east,East,1.0,1
+rush,2023,Toronto,Rush,Toronto Rush,TOR,5,7,0,5,east,East,0.4166666666666667,0
+royal,2023,Montreal,Royal,Montreal Royal,MTL,0,12,0,6,east,East,0.0,0
+empire,2024,New York,Empire,New York Empire,NY,8,5,0,3,east,East,0.6153846153846154,0
+phoenix,2024,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,5,7,0,4,east,East,0.4166666666666667,0
+breeze,2023,DC,Breeze,DC Breeze,DC,10,4,0,2,east,East,0.7142857142857143,1
+shred,2022,Salt Lake,Shred,Salt Lake Shred,SLC,11,3,0,2,west,West,0.7857142857142857,1
+legion,2023,Dallas,Legion,Dallas Legion,DAL,2,10,0,5,south,South,0.16666666666666666,0
+havoc,2023,Houston,Havoc,Houston Havoc,HTX,2,10,0,4,south,South,0.16666666666666666,0
+cascades,2023,Seattle,Cascades,Seattle Cascades,SEA,4,8,0,5,west,West,0.3333333333333333,0
+glory,2023,Boston,Glory,Boston Glory,BOS,7,6,0,3,east,East,0.5384615384615384,0
+thunderbirds,2024,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,4,8,0,5,central,Central,0.3333333333333333,0
+phoenix,2023,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,6,6,0,4,east,East,0.5,0
+mechanix,2024,Detroit,Mechanix,Detroit Mechanix,DET,1,11,0,6,central,Central,0.08333333333333333,0
+sol,2026,Austin,Sol,Austin Sol,ATX,12,2,0,1,south,South,0.8571428571428571,1
+hustle,2025,Atlanta,Hustle,Atlanta Hustle,ATL,10,4,0,1,south,South,0.7142857142857143,1
+spiders,2025,Oakland,Spiders,Oakland Spiders,OAK,10,4,0,2,west,West,0.7142857142857143,1
+cascades,2025,Seattle,Cascades,Seattle Cascades,SEA,4,8,0,4,west,West,0.3333333333333333,0
+steel,2025,Oregon,Steel,Oregon Steel,ORE,3,9,0,5,west,West,0.25,0
+sol,2025,Austin,Sol,Austin Sol,ATX,9,4,0,2,south,South,0.6923076923076923,1
+flyers,2025,Carolina,Flyers,Carolina Flyers,CAR,7,5,0,4,south,South,0.5833333333333334,0
+growlers,2025,San Diego,Growlers,San Diego Growlers,SD,8,6,0,3,south,South,0.5714285714285714,0
+aviators,2025,LA,Aviators,LA Aviators,LA,3,9,0,5,south,South,0.25,0
+havoc,2025,Houston,Havoc,Houston Havoc,HTX,2,10,0,6,south,South,0.16666666666666666,0
+growlers,2026,San Diego,Growlers,San Diego Growlers,SD,7,6,0,3,south,South,0.5384615384615384,0
+royal,2024,Montreal,Royal,Montreal Royal,MTL,4,8,0,5,east,East,0.3333333333333333,0
+rush,2024,Toronto,Rush,Toronto Rush,TOR,1,11,0,6,east,East,0.08333333333333333,0
+alleycats,2025,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,4,8,0,4,central,Central,0.3333333333333333,0
+hustle,2024,Atlanta,Hustle,Atlanta Hustle,ATL,10,3,0,2,south,South,0.7692307692307693,1
+flyers,2024,Carolina,Flyers,Carolina Flyers,CAR,12,4,0,1,south,South,0.75,1
+sol,2024,Austin,Sol,Austin Sol,ATX,7,6,0,3,south,South,0.5384615384615384,0
+legion,2024,Dallas,Legion,Dallas Legion,DAL,0,12,0,5,south,South,0.0,0
+apex,2026,Colorado,Apex,Colorado Apex,COL,3,9,0,4,west,West,0.25,0
+steel,2026,Oregon,Steel,Oregon Steel,ORE,2,10,0,5,west,West,0.16666666666666666,0
+cascades,2024,Seattle,Cascades,Seattle Cascades,SEA,11,4,0,1,west,West,0.7333333333333333,1
+allstars1,2025,WUL,All-Stars,WUL All-Stars,WUL,0,0,0,2,allstars,All Stars,,1
+glory,2025,Boston,Glory,Boston Glory,BOS,12,3,0,1,east,East,0.8,1
+breeze,2025,DC,Breeze,DC Breeze,DC,8,6,0,2,east,East,0.5714285714285714,1
+empire,2025,New York,Empire,New York Empire,NY,7,6,0,3,east,East,0.5384615384615384,0
+rush,2025,Toronto,Rush,Toronto Rush,TOR,3,9,0,6,east,East,0.25,0
+alleycats,2026,Indianapolis,AlleyCats,Indianapolis AlleyCats,IND,7,7,0,3,central,Central,0.5,0
+thunderbirds,2026,Pittsburgh,Thunderbirds,Pittsburgh Thunderbirds,PIT,2,9,1,4,central,Central,0.20833333333333334,0
+union,2026,Chicago,Union,Chicago Union,CHI,1,10,1,5,central,Central,0.125,0
+spiders,2026,Oakland,Spiders,Oakland Spiders,OAK,14,1,0,1,west,West,0.9333333333333333,1
+cascades,2026,Seattle,Cascades,Seattle Cascades,SEA,8,5,0,2,west,West,0.6153846153846154,1
+shred,2026,Salt Lake,Shred,Salt Lake Shred,SLC,6,8,0,3,west,West,0.42857142857142855,0
+glory,2026,Boston,Glory,Boston Glory,BOS,11,2,0,1,east,East,0.8461538461538461,1
+empire,2026,New York,Empire,New York Empire,NY,12,3,0,2,east,East,0.8,1
+breeze,2026,DC,Breeze,DC Breeze,DC,9,4,0,3,east,East,0.6923076923076923,0
+flyers,2026,Carolina,Flyers,Carolina Flyers,CAR,11,3,0,2,south,South,0.7857142857142857,1
+rush,2026,Toronto,Rush,Toronto Rush,TOR,6,6,0,4,east,East,0.5,0
+royal,2026,Montreal,Royal,Montreal Royal,MTL,3,9,0,5,east,East,0.25,0
+phoenix,2026,Philadelphia,Phoenix,Philadelphia Phoenix,PHI,1,11,0,6,east,East,0.08333333333333333,0
+hustle,2026,Atlanta,Hustle,Atlanta Hustle,ATL,5,7,0,4,south,South,0.4166666666666667,0
+havoc,2026,Houston,Havoc,Houston Havoc,HTX,2,10,0,5,south,South,0.16666666666666666,0
+bighorns,2026,Vegas,Bighorns,Vegas Bighorns,LV,0,12,0,6,south,South,0.0,0
+windchill,2026,Minnesota,Wind Chill,Minnesota Wind Chill,MIN,13,2,0,1,central,Central,0.8666666666666667,1
+radicals,2026,Madison,Radicals,Madison Radicals,MAD,7,6,0,2,central,Central,0.5384615384615384,1
