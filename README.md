@@ -40,13 +40,28 @@ All experiments use Leave-One-Season-Out CV (`LeaveOneGroupOut` grouped by `year
 | 3. + Team context | Iteration 2 + `winPct_z`, `isTop2Division` (`C=1.0`) | 42.9% | 64.3% | 0.579 |
 | 4. + Regularization tuning | Iteration 2 + `winPct_z` (dropped `isTop2Division`, `C=0.25`) | 50.0% | 57.1% | 0.615 |
 | 5. + Team offensive share | `totalScores_z`, `teamScoreShare_z`, `blocks_z`, `completions_z`, `completionPct_z`, `throwaways_z`, `drops_z`, `winPct_z` (`C=0.25`) | 50.0% | 64.3% | 0.605 |
+| 6. + Score-to-turnover ratio | `totalScores_z`, `blocks_z`, `completions_z`, `completionPct_z`, `scoreToTurnRatio_z`, `winPct_z`, `teamScoreShare_z` (`C=0.25`) | 50.0% | 57.1% | 0.617 |
+
+### Final Model Feature Weights (Iteration 6)
+
+Fit on all 14 seasons (`LogisticRegression(C=0.25, class_weight="balanced")`) for interpretability:
+
+| Feature | Coefficient (Log-Odds) | Odds Ratio |
+| :--- | :---: | :---: |
+| `completions_z` | 2.026 | 7.58 |
+| `totalScores_z` | 1.977 | 7.22 |
+| `blocks_z` | 1.946 | 7.00 |
+| `teamScoreShare_z` | 1.465 | 4.33 |
+| `winPct_z` | 1.457 | 4.29 |
+| `completionPct_z` | 1.338 | 3.81 |
+| `scoreToTurnRatio_z` | 0.774 | 2.17 |
 
 ## Getting Started
 
 ### Prerequisites
 
 - Python 3
-- Packages: `pandas`, `numpy`, `requests`, `scikit-learn`, and `jupyter`
+- Packages: `pandas`, `numpy`, `requests`, `scikit-learn`, `matplotlib`, and `jupyter`
 
 ### Running the Pipeline
 
